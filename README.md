@@ -1,4 +1,4 @@
-# JTime (JTime120007)
+# JTime
 
 **JTime** is a desktop application for **project and task time management**, built for coursework in the *Metodologie di Programmazione e Gestione della Complessità* track at **Università di Camerino (UNICAM)**. It provides a JavaFX UI to manage projects, estimate and record effort, plan work on a calendar day, enforce daily workload visibility, and generate structured reports—all behind a clean **layered architecture** with pluggable persistence.
 
